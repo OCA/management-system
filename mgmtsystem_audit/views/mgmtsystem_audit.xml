@@ -96,14 +96,12 @@
                 <group>
                     <filter
                         name="current"
-                        icon="terp-document-new"
                         domain="[('state','=','open')]"
                         string="Open"
                         help="Open Audits"
                     />
                     <filter
                         name="closed"
-                        icon="terp-camera_test"
                         domain="[('state','=','done')]"
                         string="Closed"
                         help="Closed Audits"
@@ -123,7 +121,7 @@
         <field name="name">mgmtsystem.audit.form</field>
         <field name="model">mgmtsystem.audit</field>
         <field name="arch" type="xml">
-            <form string="Audit" version="7.0">
+            <form>
                 <header>
                     <button
                         name="button_close"
@@ -131,7 +129,7 @@
                         invisible="state not in ['open']"
                         type="object"
                     />
-                    <field name="state" widget="statusbar" select="1" readonly="1" />
+                    <field name="state" widget="statusbar" readonly="1" />
                 </header>
                 <sheet string="Audit">
                     <group col="4" colspan="2">

@@ -10,20 +10,20 @@ class CopyVerificationLines(models.TransientModel):
     _name = "copy.verification.lines"
     _description = "Copy Verification Lines"
 
-    audit_src = fields.Many2one("mgmtsystem.audit", "Choose audit")
+    audit_src = fields.Many2one("mgmtsystem.audit", "Choose audit", required=True)
 
-    def copyVerificationLines(self):
+    def copy_verification_lines(self):
+        self.ensure_one()
         # Copy verification lines from the chosen audit to the current one
-        audit_proxy = self.env[self.env.context.get("active_model")]
-        verification_line_proxy = self.env["mgmtsystem.verification.line"]
-        audit_id = self.env.context.get("active_id")
-        src_id = self.read(["audit_src"])[0]["audit_src"][0]
-        for line in audit_proxy.browse(src_id).line_ids:
-            verification_line_proxy.create(
+        audit = self.env[self.env.context["active_model"]].browse(
+            self.env.context["active_id"]
+        )
+        for line in self.audit_src.line_ids:
+            self.env["mgmtsystem.verification.line"].create(
                 {
                     "seq": line.seq,
                     "name": line.name,
-                    "audit_id": audit_id,
+                    "audit_id": audit.id,
                     "procedure_id": line.procedure_id.id,
                     "is_conformed": False,
                 }
