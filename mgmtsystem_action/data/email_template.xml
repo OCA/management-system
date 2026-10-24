@@ -8,6 +8,7 @@
         >{{object.create_uid.company_id.email or 'noreply@localhost'}}</field>
         <field name="subject">{{object.name}}</field>
         <field name="email_to">{{object.user_id.email}}</field>
+        <field name="use_default_to" eval="False" />
         <field name="model_id" ref="model_mgmtsystem_action" />
         <field name="auto_delete" eval="True" />
         <field name="lang">{{object.create_uid.partner_id.lang}}</field>
@@ -37,6 +38,7 @@ Odoo
         >{{object.create_uid.company_id.email or 'noreply@localhost'}}</field>
         <field name="subject">Reminder on Action: "{{object.name}}"</field>
         <field name="email_to">{{object.user_id.email}}</field>
+        <field name="use_default_to" eval="False" />
         <field name="model_id" ref="model_mgmtsystem_action" />
         <field name="auto_delete" eval="True" />
         <field name="lang">{{object.create_uid.partner_id.lang}}</field>
