@@ -1,4 +1,5 @@
 from odoo import fields
+from odoo.fields import Command
 
 from odoo.addons.base.tests.common import BaseCommon
 
@@ -34,6 +35,9 @@ class TestModelReview(TestModelReviewBase):
     """Test class for mgmtsystem_review."""
 
     def test_review_misc(self):
+        self.assertEqual(self.review._fields["line_ids"].string, "Lines")
+        self.review.user_ids = [Command.link(self.env.user.id)]
+        self.assertIn(self.env.user, self.review.user_ids)
         self.assertNotEqual(self.review.reference, "NEW")
         self.review.button_close()
         self.assertEqual(self.review.state, "done")

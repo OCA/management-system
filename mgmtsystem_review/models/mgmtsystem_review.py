@@ -18,13 +18,13 @@ class MgmtsystemReview(models.Model):
     user_ids = fields.Many2many(
         "res.users",
         "mgmtsystem_review_user_rel",
-        "user_id",
         "mgmtsystem_review_id",
+        "user_id",
         "Participants",
     )
     policy = fields.Html()
     changes = fields.Html()
-    line_ids = fields.One2many("mgmtsystem.review.line", "review_id")
+    line_ids = fields.One2many("mgmtsystem.review.line", "review_id", "Lines")
     conclusion = fields.Html()
     state = fields.Selection(
         [("open", "Open"), ("done", "Closed")],
