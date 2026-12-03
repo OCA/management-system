@@ -2,3 +2,5 @@
 - [Guadaltech](https://www.guadaltech.es):
   - Fernando La Chica \<<fernando.lachica@guadaltech.es>\>
 - Yvan Dotet \<<yvan.dotet@logicasoft.eu>\>
+- [NuoBiT Solutions SL](https://www.nuobit.com):
+  - Deniz Gallo <dgallo@nuobit.com>

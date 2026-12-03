@@ -85,6 +85,9 @@ Contributors
   - Fernando La Chica <fernando.lachica@guadaltech.es>
 
 - Yvan Dotet <yvan.dotet@logicasoft.eu>
+- `NuoBiT Solutions SL <https://www.nuobit.com>`__:
+
+  - Deniz Gallo dgallo@nuobit.com
 
 Maintainers
 -----------
