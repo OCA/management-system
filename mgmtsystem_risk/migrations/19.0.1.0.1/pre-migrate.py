@@ -14,7 +14,9 @@ _table_renames = [
 ]
 
 
-@openupgrade.migrate()
+@openupgrade.migrate(no_version=True)
 def migrate(env, version):
-    openupgrade.rename_models(env.cr, _model_renames)
-    openupgrade.rename_tables(env.cr, _table_renames)
+    for model_rename, table_rename in zip(_model_renames, _table_renames, strict=False):
+        if openupgrade.table_exists(env.cr, table_rename[0]):
+            openupgrade.rename_models(env.cr, [model_rename])
+            openupgrade.rename_tables(env.cr, [table_rename])
