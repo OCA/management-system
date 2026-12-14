@@ -8,63 +8,73 @@ msgstr ""
 "Project-Id-Version: management-system (9.0)\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-08-07 06:43+0000\n"
-"PO-Revision-Date: 2016-03-04 19:38+0000\n"
-"Last-Translator: <>\n"
-"Language-Team: Galician (http://www.transifex.com/oca/OCA-management-"
-"system-9-0/language/gl/)\n"
+"PO-Revision-Date: 2026-12-14 17:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: Galician (http://www.transifex.com/oca/OCA-management-system-"
+"9-0/language/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_action
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Actions"
-msgstr ""
+msgstr "Accións"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Applications"
-msgstr ""
+msgstr "Solicitudes"
 
 #. module: mgmtsystem
 #: model:res.groups,name:mgmtsystem.group_mgmtsystem_user_manager
+#, fuzzy
 msgid "Approving User"
-msgstr ""
+msgstr "Usuario aprobador"
 
 #. module: mgmtsystem
 #: model:res.groups,name:mgmtsystem.group_mgmtsystem_auditor
+#, fuzzy
 msgid "Auditor"
-msgstr ""
+msgstr "Auditor/a"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_audit
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Audits"
-msgstr ""
+msgstr "Auditorías"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_claim
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Claims"
-msgstr ""
+msgstr "Reclamacións"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: mgmtsystem
 #: model:ir.model,name:mgmtsystem.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: mgmtsystem
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_configuration
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__create_uid
@@ -78,74 +88,87 @@ msgstr "Creado en"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Document Approval"
-msgstr ""
+msgstr "Aprobación de documentos"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_approval
+#, fuzzy
 msgid "Document Page Approval"
-msgstr ""
+msgstr "Aprobación da páxina do documento"
 
 #. module: mgmtsystem
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_manuals
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Documentation"
-msgstr ""
+msgstr "Documentación"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_environment
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Environment"
-msgstr ""
+msgstr "Contorno"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Environment Manual"
-msgstr ""
+msgstr "Manual de medio ambiente"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_environment_manual
+#, fuzzy
 msgid "Environment Manual Template"
-msgstr ""
+msgstr "Modelo de manual de medio ambiente"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_environmental_aspect
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Environmental Aspects"
-msgstr ""
+msgstr "Aspectos medioambientais"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_security_event
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Feared Events"
-msgstr ""
+msgstr "Eventos temidos"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_hazard
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Hazards"
-msgstr ""
+msgstr "Perigos"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Health & Safety Manual"
-msgstr ""
+msgstr "Manual de saúde e seguridade"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_health_safety_manual
+#, fuzzy
 msgid "Health & Safety Manual Template"
-msgstr ""
+msgstr "Modelo de manual de saúde e seguridade"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_health_safety
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Hygiene & Safety"
-msgstr ""
+msgstr "Hixiene e seguridade"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__id
@@ -155,18 +178,21 @@ msgstr "ID"
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_information_security
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Information Security"
-msgstr ""
+msgstr "Seguridade da información"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Information Security Manual"
-msgstr ""
+msgstr "Manual de seguridade da información"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_info_security_manual
+#, fuzzy
 msgid "Information Security Manual Template"
-msgstr ""
+msgstr "Modelo de manual de seguridade da información"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__write_uid
@@ -180,385 +206,515 @@ msgstr "Última actualización en"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage audits and verification lists."
-msgstr ""
+msgstr "Xestionar auditorías e listas de verificación."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage customer claims as nonconformities."
-msgstr ""
+msgstr "Xestionar as reclamacións de clientes como non conformidades."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Manage immediate, corrective, and preventive actions and improvement "
 "opportunities."
 msgstr ""
+"Xestionar accións inmediatas, correctivas e preventivas, e oportunidades de "
+"mellora."
 
 #. module: mgmtsystem
 #: model:ir.module.category,description:mgmtsystem.module_category_management_system
+#, fuzzy
 msgid ""
 "Manage management systems, manuals, KPIs, nonconformities, actions, "
 "feedbacks, audits, reviews."
 msgstr ""
+"Administrar os sistemas de xestión, manuais, KPIs, non conformidades, "
+"accións, avaliacións, auditorías, revisións."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage nonconformities analysis, planning and resolution."
 msgstr ""
+"Xestionar a análise, a planificación e a resolución de non conformidades."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage the approval workflow to control your documentation."
-msgstr ""
+msgstr "Xestionar o circuíto de aprobación para controlar a súa documentación."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage your environment management systems (ISO 14001)."
-msgstr ""
+msgstr "Xestionar os seus sistemas de xestión ambiental (ISO 14001)."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Manage your health and safety management systems (ISO 45001, OHSAS 18001)."
 msgstr ""
+"Xestionar os seus sistemas de xestión de saúde e seguridade (ISO 45001, "
+"OHSAS 18001)."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage your information security management systems (ISO 27001)"
 msgstr ""
+"Xestionar os seus sistemas de xestión da seguridade da información (ISO "
+"27001)"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manage your quality management systems (ISO 9001)."
-msgstr ""
+msgstr "Xestionar os seus sistemas de xestión da calidade (ISO 9001)."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Management Reviews"
-msgstr ""
+msgstr "Revisións pola dirección"
 
 #. module: mgmtsystem
 #: model:ir.module.category,name:mgmtsystem.module_category_management_system
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_main
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_root
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.system_form
+#, fuzzy
 msgid "Management System"
-msgstr ""
+msgstr "Sistema de xestión"
 
 #. module: mgmtsystem
 #: model:ir.actions.act_window,name:mgmtsystem.system_action
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Management Systems"
-msgstr ""
+msgstr "Sistemas de xestión"
 
 #. module: mgmtsystem
 #: model:res.groups,name:mgmtsystem.group_mgmtsystem_manager
+#, fuzzy
 msgid "Manager"
-msgstr ""
+msgstr "Xerente"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Manuals"
-msgstr ""
+msgstr "Manuais"
 
 #. module: mgmtsystem
 #: model:res.groups,comment:mgmtsystem.group_mgmtsystem_manager
+#, fuzzy
 msgid "Module administrator, able to modify configuration data."
-msgstr ""
+msgstr "Administrador do módulo, capaz de modificar os datos de configuración."
 
 #. module: mgmtsystem
 #: model:res.groups,comment:mgmtsystem.group_mgmtsystem_user_manager
+#, fuzzy
 msgid "Module user with additional permission for approvals."
-msgstr ""
+msgstr "Usuario do módulo con permiso adicional para aprobacións."
 
 #. module: mgmtsystem
 #: model:res.groups,comment:mgmtsystem.group_mgmtsystem_auditor
+#, fuzzy
 msgid ""
 "Module user with additional permission specific for the auditor job, such as "
 "effectiveness reviews."
 msgstr ""
+"Usuario do módulo con permisos adicionais para o traballo de auditor, como "
+"as revisións de efectividade."
 
 #. module: mgmtsystem
 #: model:res.groups,comment:mgmtsystem.group_mgmtsystem_viewer
+#, fuzzy
 msgid "Module user with general read only access."
-msgstr ""
+msgstr "Usuario do módulo con acceso xeral de só lectura."
 
 #. module: mgmtsystem
 #: model:res.groups,comment:mgmtsystem.group_mgmtsystem_user
+#, fuzzy
 msgid "Module user, with general read and write."
-msgstr ""
+msgstr "Usuario do módulo, con lectura e escritura xeral."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_nonconformity
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Nonconformities"
-msgstr ""
+msgstr "Non conformidades"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_procedure
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Procedures"
-msgstr ""
+msgstr "Procedementos"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_environmental_aspect
+#, fuzzy
 msgid ""
 "Provide Environmental Aspect category.\n"
 "- This installs the module mgmtsystem_environmental_aspect."
 msgstr ""
+"Proporcionar a categoría de Aspecto Ambiental.\n"
+"- Isto instala o módulo mgmtsystem_environmental_aspect."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_security_event
+#, fuzzy
 msgid ""
 "Provide Feared Events.\n"
 "- This installs the module mgmtsystem_security_event."
 msgstr ""
+"Proporcionar eventos temidos.\n"
+"- Isto instala o módulo mgmtsystem_security_event."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_hazard
+#, fuzzy
 msgid ""
 "Provide Hazards.\n"
 "- This installs the module mgmtsystem_hazard."
 msgstr ""
+"Proporcionar perigos.\n"
+"- Isto instala o módulo mgmtsystem_hazard."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_work_instruction
+#, fuzzy
 msgid ""
 "Provide Work Instructions category.\n"
 "- This installs the module document_page_work_instruction."
 msgstr ""
+"Proporcionar a categoría Instrucións de traballo.\n"
+"- Isto instala o módulo document_page_work_instruction."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Provide a Environment Manual template based on the ISO 14001:2004 standard."
 msgstr ""
+"Proporcionar un modelo de manual de medio ambiente baseado na norma ISO "
+"14001:2004."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide a Feared Event documentation category and template."
 msgstr ""
+"Proporcionar unha categoría de documentación e un modelo para eventos "
+"temidos."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Provide a Health & Safety Manual template based on the ISO 45001 / OHSAS "
 "18001 standard."
 msgstr ""
+"Proporcionar un modelo de manual de saúde e seguridade baseado na norma ISO "
+"45001 / OHSAS 18001."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Provide a Information Security Manual template based on the ISO 27001 "
 "standard."
 msgstr ""
+"Proporcionar un modelo de manual de seguridade da información baseado na "
+"norma ISO 27001."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide a Procedure documentation category and template."
 msgstr ""
+"Proporcionar unha categoría de documentación e un modelo para procedementos."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide a Quality Manual template based on the ISO 9001:2008 standard."
 msgstr ""
+"Proporcionar un modelo de manual da calidade baseado na norma ISO 9001:2008."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide a Work Instruction documentation category and template."
 msgstr ""
+"Proporcionar unha categoría de documentación e un modelo para instrucións de "
+"traballo."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_health_safety_manual
+#, fuzzy
 msgid ""
 "Provide a health and safety manual template.\n"
 "- This installs the module document_page_health_safety_manual."
 msgstr ""
+"Proporcionar un modelo de manual de saúde e seguridade.\n"
+"- Isto instala o módulo document_page_health_safety_manual."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_quality_manual
+#, fuzzy
 msgid ""
 "Provide a quality manual template.\n"
 "- This installs the module document_page_quality_manual."
 msgstr ""
+"Proporcionar un modelo de manual de calidade.\n"
+"- Isto instala o módulo document_page_quality_manual."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_action
+#, fuzzy
 msgid ""
 "Provide actions and improvement opportunities tools.\n"
 "- This installs the module mgmtsystem_action."
 msgstr ""
+"Proporcionar ferramentas de accións e oportunidades de mellora.\n"
+"- Isto instala o módulo mgmtsystem_action."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide an Environmental Aspect documentation category and template."
 msgstr ""
+"Proporcionar unha categoría e un modelo de documentación de aspectos "
+"ambientais."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Provide an Hazards documentation category and template."
-msgstr ""
+msgstr "Proporcionar unha categoría e un modelo de documentación de perigos."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_environment_manual
+#, fuzzy
 msgid ""
 "Provide an environment manual template.\n"
 "- This installs the module document_page_environment_manual."
 msgstr ""
+"Proporcionar un modelo de manual ambiental.\n"
+"- Isto instala o módulo document_page_environment_manual."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_info_security_manual
+#, fuzzy
 msgid ""
 "Provide an information security manual.\n"
 "- This installs the module mgmtsystem_info_security_manual."
 msgstr ""
+"Proporcionar un manual de seguridade da información.\n"
+"- Isto instala o módulo mgmtsystem_info_security_manual."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_audit
+#, fuzzy
 msgid ""
 "Provide audit tools.\n"
 "- This installs the module mgmtsystem_audit."
 msgstr ""
+"Proporcionar ferramentas de auditoría.\n"
+"- Isto instala o módulo mgmtsystem_audit."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_claim
+#, fuzzy
 msgid ""
 "Provide claim tools.\n"
 "- This installs the module mgmtsystem_claim."
 msgstr ""
+"Proporcionar ferramentas de reclamación.\n"
+"- Isto instala o módulo mgmtsystem_claim."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_approval
+#, fuzzy
 msgid ""
 "Provide document approval and history. \n"
 "- This installs the module document_page_approval."
 msgstr ""
+"Proporciona aprobación e histórico de documentos. \n"
+"- Isto instala o módulo document_page_approval."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_environment
+#, fuzzy
 msgid ""
 "Provide environment management tools.\n"
 "- This installs the module mgmtsystem_environment."
 msgstr ""
+"Proporcionar ferramentas de xestión do ambiente.\n"
+"- Isto instala o módulo mgmtsystem_environment."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_health_safety
+#, fuzzy
 msgid ""
 "Provide health and safety management tools.\n"
 "- This installs the module mgmtsystem_health_safety."
 msgstr ""
+"Proporcionar ferramentas de xestión da saúde e a seguridade.\n"
+"- Isto instala o módulo mgmtsystem_health_safety."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_information_security
+#, fuzzy
 msgid ""
 "Provide information security tools.\n"
 "- This installs the module mgmtsystem_information_security."
 msgstr ""
+"Proporcionar ferramentas de seguridade da información.\n"
+"- Isto instala o módulo mgmtsystem_information_security."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_nonconformity
+#, fuzzy
 msgid ""
 "Provide non conformity tools.\n"
 "- This installs the module mgmtsystem_nonconformity."
 msgstr ""
+"Proporcionar ferramentas de non conformidade.\n"
+"- Isto instala o módulo mgmtsystem_nonconformity."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_document_page_procedure
+#, fuzzy
 msgid ""
 "Provide procedures category.\n"
 "- This installs the module document_page_procedure."
 msgstr ""
+"Proporcionar a categoría de procedementos.\n"
+"- Isto instala o módulo document_page_procedure."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_quality
+#, fuzzy
 msgid ""
 "Provide quality management tools.\n"
 "- This installs the module mgmtsystem_quality."
 msgstr ""
+"Proporcionar ferramentas de xestión da calidade.\n"
+"- Isto instala o módulo mgmtsystem_quality."
 
 #. module: mgmtsystem
 #: model:ir.model.fields,help:mgmtsystem.field_res_config_settings__module_mgmtsystem_review
+#, fuzzy
 msgid ""
 "Provide review tools.\n"
 "- This installs the module mgmtsystem_review."
 msgstr ""
+"Proporcionar ferramentas de revisión.\n"
+"- Isto instala o módulo mgmtsystem_review."
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Quality"
-msgstr ""
+msgstr "Calidade"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Quality Manual"
-msgstr ""
+msgstr "Manual de calidade"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_quality_manual
+#, fuzzy
 msgid "Quality Manual Template"
-msgstr ""
+msgstr "Modelo do manual de calidade"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_quality
+#, fuzzy
 msgid "Quality Tools"
-msgstr ""
+msgstr "Ferramentas de calidade"
 
 #. module: mgmtsystem
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_report
+#, fuzzy
 msgid "Reports"
-msgstr ""
+msgstr "Informes"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_mgmtsystem_review
+#, fuzzy
 msgid "Reviews"
-msgstr ""
+msgstr "Recensións"
 
 #. module: mgmtsystem
 #: model:ir.actions.act_window,name:mgmtsystem.action_mgmtsystem_configuration
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_settings
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "Axustes"
 
 #. module: mgmtsystem
 #: model:ir.model,name:mgmtsystem.model_mgmtsystem_system
 #: model:ir.model.fields,field_description:mgmtsystem.field_mgmtsystem_system__name
+#, fuzzy
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #. module: mgmtsystem
 #: model:ir.ui.menu,name:mgmtsystem.menu_mgmtsystem_configuration_system
+#, fuzzy
 msgid "Systems"
-msgstr ""
+msgstr "Sistemas"
 
 #. module: mgmtsystem
 #. odoo-python
 #: code:addons/mgmtsystem/models/res_config.py:0
+#, fuzzy
 msgid ""
 "The following modules are not available: %(addons)s\n"
 "Learn more on the corresponding Github issue and consider contributing:\n"
 msgstr ""
+"Os seguintes módulos non están dispoñibles: %(addons)s\n"
+"Obteña máis información na incidencia correspondente de Github e considere "
+"contribuír:\n"
 
 #. module: mgmtsystem
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Top management reviews."
-msgstr ""
+msgstr "Revisións da dirección."
 
 #. module: mgmtsystem
 #: model:res.groups,name:mgmtsystem.group_mgmtsystem_user
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: mgmtsystem
 #: model:res.groups,name:mgmtsystem.group_mgmtsystem_viewer
+#, fuzzy
 msgid "Viewer"
-msgstr ""
+msgstr "Visor"
 
 #. module: mgmtsystem
 #: model:ir.model.fields,field_description:mgmtsystem.field_res_config_settings__module_document_page_work_instruction
 #: model_terms:ir.ui.view,arch_db:mgmtsystem.res_config_settings_view_form
+#, fuzzy
 msgid "Work Instructions"
-msgstr ""
+msgstr "Instrucións de traballo"
 
 #~ msgid "Cancel"
 #~ msgstr "Cancelar"
