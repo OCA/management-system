@@ -1,9 +1,14 @@
+# Copyright 2026 NuoBiT Solutions SL - Deniz Gallo <dgallo@nuobit.com>
+# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+
 import time
 from datetime import datetime, timedelta
 from unittest import mock
 
 from odoo import exceptions
 from odoo.tests import common
+
+from odoo.addons.mail.tests.common import MockEmail
 
 
 def freeze_time(dt):
@@ -12,7 +17,7 @@ def freeze_time(dt):
     return mock_time
 
 
-class TestModelAction(common.SavepointCase):
+class TestModelAction(common.SavepointCase, MockEmail):
     """Test class for mgmtsystem_action."""
 
     @classmethod
@@ -22,6 +27,18 @@ class TestModelAction(common.SavepointCase):
         cls.env = cls.env(context=dict(cls.env.context, tracking_disable=True))
         cls.record = cls.env["mgmtsystem.action"].create(
             {"name": "SampleAction", "type_action": "immediate"}
+        )
+        cls.company_a = cls.env.ref("base.main_company")
+        cls.company_a.email = "company_a@example.com"
+        cls.company_b = cls.env["res.company"].create(
+            {"name": "Company B", "email": "company_b@example.com"}
+        )
+        cls.user = common.new_test_user(
+            cls.env,
+            login="action_user",
+            groups="base.group_user,mgmtsystem.group_mgmtsystem_user",
+            company_id=cls.company_b.id,
+            company_ids=[(6, 0, [cls.company_a.id, cls.company_b.id])],
         )
 
     def _assert_date_equal(self, val, expected=None):
@@ -92,3 +109,28 @@ class TestModelAction(common.SavepointCase):
         with mock.patch.object(type(tmpl_model), "send_mail") as mocked:
             self.record.send_mail_for_action()
             mocked.assert_called_with(self.record.id, force_send=True)
+
+    def test_create_action_email_from_company(self):
+        """Check the mail is sent from the action's company, not the user's."""
+        # drop the cache so that the user's record rules apply
+        self.env["res.company"].invalidate_cache()
+        with self.mock_mail_gateway():
+            self.env["mgmtsystem.action"].with_user(self.user).with_context(
+                allowed_company_ids=self.company_a.ids
+            ).create({"name": "SampleAction", "type_action": "immediate"})
+        self.assertEqual(self._new_mails.email_from, "company_a@example.com")
+
+    def test_create_action_email_from_fallback(self):
+        """Check the mail of an action without company is sent from noreply."""
+        self.env["res.company"].invalidate_cache()
+        with self.mock_mail_gateway():
+            self.env["mgmtsystem.action"].with_user(self.user).with_context(
+                allowed_company_ids=self.company_a.ids
+            ).create(
+                {
+                    "name": "SampleAction",
+                    "type_action": "immediate",
+                    "company_id": False,
+                }
+            )
+        self.assertEqual(self._new_mails.email_from, "noreply@localhost")
