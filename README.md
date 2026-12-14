@@ -28,11 +28,11 @@ addon | version | maintainers | summary
 [document_page_quality_manual](document_page_quality_manual/) | 14.0.1.0.0 |  | Quality Manual
 [document_page_work_instruction](document_page_work_instruction/) | 14.0.1.0.0 |  | Document Management - Wiki - Work Instructions
 [mgmtsystem](mgmtsystem/) | 14.0.1.0.0 |  | Management System
-[mgmtsystem_action](mgmtsystem_action/) | 14.0.1.0.2 |  | Management System - Action
+[mgmtsystem_action](mgmtsystem_action/) | 14.0.1.1.0 |  | Management System - Action
 [mgmtsystem_action_efficacy](mgmtsystem_action_efficacy/) | 14.0.1.0.1 |  | Add information on the application of the Action.
 [mgmtsystem_action_template](mgmtsystem_action_template/) | 14.0.1.1.0 |  | Add Template management for Actions.
 [mgmtsystem_audit](mgmtsystem_audit/) | 14.0.1.0.0 |  | Management System - Audit
-[mgmtsystem_claim](mgmtsystem_claim/) | 14.0.1.0.0 |  | Management System - Claim
+[mgmtsystem_claim](mgmtsystem_claim/) | 14.0.1.1.0 |  | Management System - Claim
 [mgmtsystem_environment](mgmtsystem_environment/) | 14.0.1.0.0 |  | Environment Management System
 [mgmtsystem_evaluation](mgmtsystem_evaluation/) | 14.0.1.0.3 |  | Evaluate records within your management system
 [mgmtsystem_evaluation_hr](mgmtsystem_evaluation_hr/) | 14.0.1.0.0 |  | Allow to use evaluations on Employees
