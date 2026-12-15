@@ -85,6 +85,9 @@ Contributors
 * `Guadaltech <https://www.guadaltech.es>`_:
 
   * Fernando La Chica <fernando.lachica@guadaltech.es>
+* `NuoBiT Solutions SL <https://www.nuobit.com>`__:
+
+  * Eric Antones <eantones@nuobit.com>
 
 Maintainers
 ~~~~~~~~~~~
