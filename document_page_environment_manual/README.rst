@@ -107,6 +107,14 @@ OCA, or the Odoo Community Association, is a nonprofit organization whose
 mission is to support the collaborative development of Odoo features and
 promote its widespread use.
 
+.. |maintainer-notsebtho| image:: https://github.com/notsebtho.png?size=40px
+    :target: https://github.com/notsebtho
+    :alt: notsebtho
+
+Current `maintainer <https://odoo-community.org/page/maintainer-role>`__:
+
+|maintainer-notsebtho| 
+
 This module is part of the `OCA/management-system <https://github.com/OCA/management-system/tree/20.0/document_page_environment_manual>`_ project on GitHub.
 
 You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.
