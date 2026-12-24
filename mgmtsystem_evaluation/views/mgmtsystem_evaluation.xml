@@ -24,13 +24,13 @@
                     <button
                         name="cancel"
                         string="Cancel"
-                        states="draft,progress,done"
+                        attrs="{'invisible': ['|', ('state', 'not in', ['draft', 'progress', 'done']), ('is_user', '=', True)]}"
                         type="object"
                     />
                     <button
                         name="back_to_draft"
                         string="Back to draft"
-                        attrs="{'invisible': [('state', '=', 'draft')]}"
+                        attrs="{'invisible': ['|', ('state', '=', 'draft'), ('is_user', '=', True)]}"
                         type="object"
                         groups="mgmtsystem.group_mgmtsystem_manager"
                     />
@@ -136,6 +136,7 @@
             <tree>
                 <field name="name" />
                 <field name="template_id" />
+                <field name="resource" />
                 <field name="res_id" />
                 <field name="model" invisible="1" />
                 <field name="state" />
