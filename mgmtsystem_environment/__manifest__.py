@@ -7,6 +7,7 @@
     "version": "20.0.1.0.0",
     "author": "Savoir-faire Linux, Gray Matter Logic, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/management-system",
+    "development_status": "Beta",
     "license": "AGPL-3",
     "category": "Management Systems",
     "depends": [
