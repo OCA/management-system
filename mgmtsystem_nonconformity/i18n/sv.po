@@ -301,6 +301,8 @@ msgid "Direction Review"
 msgstr "Riktningsöversikt"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__display_name
@@ -386,11 +388,6 @@ msgid "Group"
 msgstr "Grupp"
 
 #. module: mgmtsystem_nonconformity
-#: model_terms:ir.ui.view,arch_db:mgmtsystem_nonconformity.view_mgmtsystem_nonconformity_filter
-msgid "Group By..."
-msgstr "Gruppera efter..."
-
-#. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__has_message
 msgid "Has Message"
 msgstr "Har meddelande"
@@ -410,6 +407,8 @@ msgid "Human resource not available or inadequate"
 msgstr "Personalresurser saknas eller är otillräckliga"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__id
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__id
@@ -464,7 +463,6 @@ msgid "Instruction not respected"
 msgstr "Instruktioner respekteras inte"
 
 #. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.demo_origin
 #: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.nc_origin_internal_audit
 msgid "Internal Audit"
 msgstr "Internrevision"
@@ -488,11 +486,6 @@ msgstr "Börjar Stage"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__kanban_state
 msgid "Kanban State"
 msgstr "Kanban-stat"
-
-#. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.cause,name:mgmtsystem_nonconformity.demo_cause
-msgid "Lack of expertise"
-msgstr "Brist på expertis"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__write_uid
@@ -552,11 +545,6 @@ msgstr "Min aktivitet Deadline"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__name
 msgid "Name"
 msgstr "Namn"
-
-#. module: mgmtsystem_nonconformity
-#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_calendar_event_id
-msgid "Next Activity Calendar Event"
-msgstr "Nästa aktivitet i aktivitetskalendern"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_date_deadline
@@ -908,6 +896,15 @@ msgid ""
 msgstr ""
 "välj kryssrutan stis om detta är standardstadiet\n"
 "för nya avvikelser"
+
+#~ msgid "Group By..."
+#~ msgstr "Gruppera efter..."
+
+#~ msgid "Lack of expertise"
+#~ msgstr "Brist på expertis"
+
+#~ msgid "Next Activity Calendar Event"
+#~ msgstr "Nästa aktivitet i aktivitetskalendern"
 
 #~ msgid "Non Conformity"
 #~ msgstr "Icke-överensstämmelse"

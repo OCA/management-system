@@ -296,6 +296,8 @@ msgid "Direction Review"
 msgstr "بازبینی مسیر"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__display_name
@@ -381,11 +383,6 @@ msgid "Group"
 msgstr "گروه"
 
 #. module: mgmtsystem_nonconformity
-#: model_terms:ir.ui.view,arch_db:mgmtsystem_nonconformity.view_mgmtsystem_nonconformity_filter
-msgid "Group By..."
-msgstr "گروه‌بندی براساس ..."
-
-#. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__has_message
 msgid "Has Message"
 msgstr "پیامی وجود دارد"
@@ -405,6 +402,8 @@ msgid "Human resource not available or inadequate"
 msgstr "منابع انسانی ناموجود یا ناکافی"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__id
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__id
@@ -459,7 +458,6 @@ msgid "Instruction not respected"
 msgstr "دستورالعمل‌ها رعایت نشده‌اند"
 
 #. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.demo_origin
 #: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.nc_origin_internal_audit
 msgid "Internal Audit"
 msgstr "حسابرسی داخلی"
@@ -483,11 +481,6 @@ msgstr "آیا در مرحله‌ی شروع است"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__kanban_state
 msgid "Kanban State"
 msgstr "وضعیت کانبان"
-
-#. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.cause,name:mgmtsystem_nonconformity.demo_cause
-msgid "Lack of expertise"
-msgstr "عدم وجود تخصص"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__write_uid
@@ -547,11 +540,6 @@ msgstr "سررسید فعالیت من"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__name
 msgid "Name"
 msgstr "نام"
-
-#. module: mgmtsystem_nonconformity
-#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_calendar_event_id
-msgid "Next Activity Calendar Event"
-msgstr "رویداد بعدی گاهشمار فعالیت‌ها"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_date_deadline
@@ -903,6 +891,15 @@ msgid ""
 msgstr ""
 "اگر این مرحله به صورت پیش‌فرض برای عدم تطابق‌ها وجود دارد\n"
 "مربع را علامت بزنید"
+
+#~ msgid "Group By..."
+#~ msgstr "گروه‌بندی براساس ..."
+
+#~ msgid "Lack of expertise"
+#~ msgstr "عدم وجود تخصص"
+
+#~ msgid "Next Activity Calendar Event"
+#~ msgstr "رویداد بعدی گاهشمار فعالیت‌ها"
 
 #~ msgid "Non Conformity"
 #~ msgstr "عدم تطابق"

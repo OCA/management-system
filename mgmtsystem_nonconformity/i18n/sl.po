@@ -302,6 +302,8 @@ msgid "Direction Review"
 msgstr "Revizija vodstva"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__display_name
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__display_name
@@ -387,11 +389,6 @@ msgid "Group"
 msgstr "Združi"
 
 #. module: mgmtsystem_nonconformity
-#: model_terms:ir.ui.view,arch_db:mgmtsystem_nonconformity.view_mgmtsystem_nonconformity_filter
-msgid "Group By..."
-msgstr "Združi po..."
-
-#. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__has_message
 msgid "Has Message"
 msgstr "Vsebuje sporočilo"
@@ -411,6 +408,8 @@ msgid "Human resource not available or inadequate"
 msgstr "Kader ni na voljo ali ni primeren"
 
 #. module: mgmtsystem_nonconformity
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mail_thread__id
+#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_action__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_cause__id
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity_origin__id
@@ -467,7 +466,6 @@ msgid "Instruction not respected"
 msgstr "Navodila niso bila spoštovana"
 
 #. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.demo_origin
 #: model:mgmtsystem.nonconformity.origin,name:mgmtsystem_nonconformity.nc_origin_internal_audit
 msgid "Internal Audit"
 msgstr "Notranja revizija"
@@ -491,11 +489,6 @@ msgstr "Je začetna stopnja"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__kanban_state
 msgid "Kanban State"
 msgstr "Kanban stanje"
-
-#. module: mgmtsystem_nonconformity
-#: model:mgmtsystem.nonconformity.cause,name:mgmtsystem_nonconformity.demo_cause
-msgid "Lack of expertise"
-msgstr "Pomanjkanje strokovnosti"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__write_uid
@@ -555,11 +548,6 @@ msgstr "Rok mojih aktivnosti"
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__name
 msgid "Name"
 msgstr "Naziv"
-
-#. module: mgmtsystem_nonconformity
-#: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_calendar_event_id
-msgid "Next Activity Calendar Event"
-msgstr "Naslednji dogodek v koledarju aktivnosti"
 
 #. module: mgmtsystem_nonconformity
 #: model:ir.model.fields,field_description:mgmtsystem_nonconformity.field_mgmtsystem_nonconformity__activity_date_deadline
@@ -911,6 +899,15 @@ msgid ""
 msgstr ""
 "označite to polje, če je to privzeta stopnja \n"
 "za nove neskladnosti"
+
+#~ msgid "Group By..."
+#~ msgstr "Združi po..."
+
+#~ msgid "Lack of expertise"
+#~ msgstr "Pomanjkanje strokovnosti"
+
+#~ msgid "Next Activity Calendar Event"
+#~ msgstr "Naslednji dogodek v koledarju aktivnosti"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Zadnjič spremenjeno"
