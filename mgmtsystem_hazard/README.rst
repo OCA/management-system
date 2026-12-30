@@ -96,6 +96,9 @@ Contributors
 
 - Yvan Dotet <yvan.dotet@logicasoft.eu>
 - [Heliconia Solutions Pvt. Ltd.](https://www.heliconia.io)
+- `NuoBiT Solutions SL <https://www.nuobit.com>`__:
+
+  - Eric Antones <eantones@nuobit.com>
 
 Maintainers
 -----------
