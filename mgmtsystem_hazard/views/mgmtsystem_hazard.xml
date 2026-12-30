@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 NuoBiT Solutions SL - Eric Antones <eantones@nuobit.com>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
 <odoo>
     <menuitem
         id="menu_mgmtsystem_configuration_hazards"
@@ -36,6 +38,32 @@
                     <field name="acceptability" />
                     <field name="company_id" groups="base.group_multi_company" />
                 </group>
+                <filter
+                    name="filter_activities_my"
+                    string="My Activities"
+                    invisible="1"
+                    domain="[('activity_user_id', '=', uid)]"
+                />
+                <separator invisible="1" />
+                <filter
+                    name="activities_overdue"
+                    string="Late Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '&lt;', 'today')]"
+                    help="Show all records whose next activity date is past"
+                />
+                <filter
+                    name="activities_today"
+                    string="Today Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '=', 'today')]"
+                />
+                <filter
+                    name="activities_upcoming_all"
+                    string="Future Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '&gt;', 'today')]"
+                />
                 <newline />
                 <group>
                     <filter

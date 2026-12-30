@@ -1,4 +1,5 @@
 # Copyright (C) 2010 Savoir-faire Linux (<http://www.savoirfairelinux.com>).
+# Copyright 2026 NuoBiT Solutions SL - Eric Antones <eantones@nuobit.com>
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 from odoo import fields, models
@@ -9,7 +10,7 @@ class MgmtsystemHazard(models.Model):
 
     _name = "mgmtsystem.hazard"
     _description = __doc__
-    _inherit = ["mail.thread"]
+    _inherit = ["mail.thread", "mail.activity.mixin"]
 
     name = fields.Char(required=True, translate=True)
     type_id = fields.Many2one("mgmtsystem.hazard.type", required=True)
