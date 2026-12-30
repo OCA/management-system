@@ -1,3 +1,5 @@
+<!-- Copyright 2026 NuoBiT Solutions SL - Eric Antones <eantones@nuobit.com>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
 <odoo>
 
     <menuitem
@@ -36,6 +38,25 @@
             <field name="acceptability" />
             <field name="company_id" groups="base.group_multi_company" />
           </group>
+          <filter
+                    name="activities_overdue"
+                    string="Late Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '&lt;', context_today().strftime('%Y-%m-%d'))]"
+                    help="Show all records which has next action date is before today"
+                />
+          <filter
+                    name="activities_today"
+                    string="Today Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '=', context_today().strftime('%Y-%m-%d'))]"
+                />
+          <filter
+                    name="activities_upcoming_all"
+                    string="Future Activities"
+                    invisible="1"
+                    domain="[('my_activity_date_deadline', '&gt;', context_today().strftime('%Y-%m-%d'))]"
+                />
           <newline />
           <group expand="0" string="Group By...">
             <filter
@@ -90,6 +111,7 @@
                         widget="mail_followers"
                         groups="base.group_user"
                     />
+              <field name="activity_ids" widget="mail_activity" />
               <field name="message_ids" widget="mail_thread" />
           </div>
         </form>
